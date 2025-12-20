@@ -6,6 +6,7 @@ import java.util.Objects;
 public class Category {
     private Long id;
     private String name;
+    private String description;
 
     public Category(String name) {
         this.name = name;
